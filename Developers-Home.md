@@ -1,1 +1,0 @@
-This is developers wiki. Please see end-user guide here — https://alco-coders.github.io/stop-covid-19/
