@@ -1,6 +1,8 @@
 This is developers wiki. For end-user guides please visit https://alco-coders.github.io/stop-covid-19/
+
 ***
-See below an original guide. It will be split into developers wiki and end-user guides.
+
+**FIXME:** split the original guide into developers wiki and end-user guides.
 
 # stop-covid-19
 > Running Folding@home and Rosetta@home on your AWS EC2 Spot instance to fight with COVID-19.
